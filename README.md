@@ -1,3 +1,1 @@
 # Lab3
-
-gukygjuytf
