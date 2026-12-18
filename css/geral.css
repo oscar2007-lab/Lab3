@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-image: url("../Imagens/fundo.png");
+    background-size: cover;
+    background-position: center;
+    font-family: Arial;
+    color: #380900;
+}
+
+button {
+    background-color: #FFDB42;
+    color: #380900;
+    border: 0.6vw solid #380900;
+    border-radius: 100px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #FFB52E;
+}
+
+.mesa {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 43%;
+    background-color: #FFA545;
+    border-top: 5px solid #380900;
+}
