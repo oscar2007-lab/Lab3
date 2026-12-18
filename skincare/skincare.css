@@ -1,4 +1,47 @@
 /* Página normal - Skincare */
+#espelho{
+    position: absolute;
+    left: 30%;
+    top: 0%;
+    width: 45%;
+    z-index: 3;
+}
+
+#cremes{
+    right: 9%;
+    bottom: 34%;
+    width: 27%;
+    z-index: 4;
+}
+
+#frasco{
+    left: 25%;
+    bottom: 34%;
+    width: 8%;
+    z-index: 4;
+}
+
+#mao{
+    left: 0;
+    bottom: 0;
+    width: 34%;
+    z-index: 5;
+}
+
+#tracinhos{
+    left: 16%;
+    top: 18%;
+    width: 26%;
+    z-index: 6;
+}
+
+#espelho,
+#cremes,
+#frasco,
+#mao,
+#tracinhos {
+    position: absolute;
+}
 
 
 /* Página de resposta certa - Skincare */
