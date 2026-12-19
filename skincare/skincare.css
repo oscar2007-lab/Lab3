@@ -1,23 +1,23 @@
 /* Página normal - Skincare */
 #espelho{
     position: absolute;
-    left: 30%;
+    left: 35%;
     top: 0%;
     width: 45%;
     z-index: 3;
 }
 
 #cremes{
-    right: 9%;
-    bottom: 34%;
+    right: 0%;
+    bottom: 30%;
     width: 27%;
     z-index: 4;
 }
 
 #frasco{
-    left: 25%;
-    bottom: 34%;
-    width: 8%;
+    left: 30%;
+    bottom:25%;
+    width: 14%;
     z-index: 4;
 }
 
@@ -43,6 +43,30 @@
     position: absolute;
 }
 
+#btn_viral,
+#btn-teu {
+    position: absolute;
+    bottom: 12%;
+    z-index: 7;
+    padding: 12px 32px;
+    font-size: 40px;
+}
+
+#btn_viral {
+    left: 27%;
+}
+
+#btn-teu {
+    left: 77%;
+}
+
+#tracinhos{
+    position: absolute;
+    top: 5%;
+    left: 25%;
+    width: 10%;
+    transform: rotate(75deg);
+}
 
 /* Página de resposta certa - Skincare */
 
