@@ -1,6 +1,38 @@
 /* Página normal - Pequeno-almoço */
 
+.maocomtelefone{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 90%;
+    z-index: 6;
+}
 
+.caixote{
+    position: absolute;
+    right: 8%;
+    bottom: 24%;
+    width: 22%;
+    z-index: 5;
+}
+
+.ovos{
+    position: absolute;
+    left: 50%;
+    bottom: 24%;
+    transform: translateX(-50%);
+    width: 35%;
+    z-index: 5;
+}
+
+
+.btn_decisao button{
+    border: 6px solid #380900;
+}
+
+.btn_decisao {
+    left: 15%;
+}
 /* Página de resposta certa - Pequeno-almoço */
 
 
