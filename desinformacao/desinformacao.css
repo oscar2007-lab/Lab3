@@ -1,5 +1,34 @@
 /* Página normal - Desinformação */
 
+.telemovelnoticia {
+    position: absolute;
+    left: 47%;
+    bottom: -15%;
+    transform: translateX(-50%);
+    height: 105%;
+    z-index: 6;
+}
+
+.btn_decisao {
+    position: absolute;
+    top: auto;
+    bottom: 20%;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 0 5%;
+    z-index: 7;
+    box-sizing: border-box;
+}
+
+.btn_decisao button {
+    min-width: 24%;
+    line-height: 1.2;
+    font-size: 2.2vw;
+    padding: 15px 30px;
+}
 
 /* Página de resposta certa - Desinformação */
 

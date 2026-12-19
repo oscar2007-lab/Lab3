@@ -1,4 +1,6 @@
 /* Página normal - Pequeno-almoço */
+
+
 .maocomtelefone {
     position: absolute;
     left: 0;
@@ -9,18 +11,18 @@
 
 .caixote {
     position: absolute;
-    right: 8%;
+    right: 0;
     bottom: 24%;
-    width: 22%;
+    width: 15%;
     z-index: 5;
 }
 
 .ovos {
     position: absolute;
     left: 50%;
-    bottom: 24%;
+    bottom: 40%;
     transform: translateX(-50%);
-    width: 35%;
+    width: 25%;
     z-index: 5;
 }
 
@@ -29,15 +31,25 @@
 }
 
 
-#tracinhoss{
+#tracinhos1{
     position: absolute;
-    left: 50%;
-    width: 20%;
+    left: 52%;
+    width: 15%;
     bottom: 60%;
-    transform: rotate(20deg);
+    transform: rotate(35deg);
+    z-index: 7;
 
 }
 
+#tracinhos2{
+    position: absolute;
+    width: 10%;
+    z-index: 7;
+    transform: rotate(-35deg);
+    left: 81%;
+    bottom: 53%;
+
+}
 
 .btn_decisao{
     position: absolute;
@@ -51,6 +63,14 @@
 }
 .btn_decisao button {
     padding: 10px 24px;
+}
+
+#mesanova{
+    position: absolute;
+    left: 15%;
+    z-index: 2;
+    width: 70%;
+    top: 22%;
 }
 
 
