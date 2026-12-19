@@ -1,23 +1,23 @@
 /* Página normal - Skincare */
 #espelho{
     position: absolute;
-    left: 30%;
+    left: 35%;
     top: 0%;
     width: 45%;
     z-index: 3;
 }
 
 #cremes{
-    right: 9%;
-    bottom: 34%;
+    right: 0%;
+    bottom: 30%;
     width: 27%;
     z-index: 4;
 }
 
 #frasco{
-    left: 25%;
-    bottom: 34%;
-    width: 8%;
+    left: 30%;
+    bottom:25%;
+    width: 14%;
     z-index: 4;
 }
 
@@ -41,6 +41,11 @@
 #mao,
 #tracinhos {
     position: absolute;
+}
+
+#btn-teu{
+    position: relative;
+    left: 350px;
 }
 
 
