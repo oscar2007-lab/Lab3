@@ -12,17 +12,17 @@
 .caixote {
     position: absolute;
     right: 0;
-    bottom: 24%;
-    width: 15%;
+    bottom: 30%;
+    width: 10%;
     z-index: 5;
 }
 
 .ovos {
     position: absolute;
     left: 50%;
-    bottom: 40%;
+    bottom: 34%;
     transform: translateX(-50%);
-    width: 25%;
+    width: 30%;
     z-index: 5;
 }
 
@@ -44,10 +44,10 @@
 #tracinhos2{
     position: absolute;
     width: 10%;
-    z-index: 7;
+    z-index: 0;
     transform: rotate(-35deg);
-    left: 81%;
-    bottom: 53%;
+    left: 85%;
+    bottom: 50%;
 
 }
 
