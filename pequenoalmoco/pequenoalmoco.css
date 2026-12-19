@@ -1,6 +1,5 @@
 /* Página normal - Pequeno-almoço */
-
-.maocomtelefone{
+.maocomtelefone {
     position: absolute;
     left: 0;
     bottom: 0;
@@ -8,7 +7,7 @@
     z-index: 6;
 }
 
-.caixote{
+.caixote {
     position: absolute;
     right: 8%;
     bottom: 24%;
@@ -16,7 +15,7 @@
     z-index: 5;
 }
 
-.ovos{
+.ovos {
     position: absolute;
     left: 50%;
     bottom: 24%;
@@ -25,15 +24,37 @@
     z-index: 5;
 }
 
-
-.btn_decisao button{
-    border: 6px solid #380900;
-}
-
 .btn_decisao {
     left: 15%;
 }
-/* Página de resposta certa - Pequeno-almoço */
 
 
-/* Página de resposta errada - Pequeno-almoço */
+#tracinhoss{
+    position: absolute;
+    left: 50%;
+    width: 20%;
+    bottom: 60%;
+    transform: rotate(20deg);
+
+}
+
+
+.btn_decisao{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 12%;
+    display: flex;
+    justify-content: center;
+    gap: 12%;
+    z-index: 7;
+}
+.btn_decisao button {
+    padding: 10px 24px;
+}
+
+
+/* Aviso da resposta certa */
+
+
+/* Aviso da resposta errada */

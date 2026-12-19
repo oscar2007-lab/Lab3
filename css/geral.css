@@ -99,21 +99,3 @@ button:hover {
     width: 100%;
     font-size: 4vw;
 }
-.btn_decisao{
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 12%;
-    display: flex;
-    justify-content: center;
-    gap: 12%;
-    z-index: 7;
-}
-.btn_decisao button {
-    background-color: #FFE066;
-    color: #111111;
-    border: 3px solid #111111;
-    border-radius: 999px;
-    padding: 10px 24px;
-    font-weight: 700;
-}
