@@ -43,11 +43,30 @@
     position: absolute;
 }
 
-#btn-teu{
-    position: relative;
-    left: 350px;
+#btn_viral,
+#btn-teu {
+    position: absolute;
+    bottom: 12%;
+    z-index: 7;
+    padding: 12px 32px;
+    font-size: 40px;
 }
 
+#btn_viral {
+    left: 27%;
+}
+
+#btn-teu {
+    left: 77%;
+}
+
+#tracinhos{
+    position: absolute;
+    top: 5%;
+    left: 25%;
+    width: 10%;
+    transform: rotate(75deg);
+}
 
 /* Página de resposta certa - Skincare */
 
