@@ -1,5 +1,27 @@
 /* Página normal - Desinformação */
 
+.telemovelnoticia {
+    position: absolute;
+    left: 47%;
+    bottom: -15%;
+    transform: translateX(-50%);
+    height: 105%;
+    z-index: 6;
+}
+
+.btn_decisao {
+    top: 40%;
+    bottom: auto;
+    justify-content: space-between;
+    padding: 0 5%;
+    align-items: center;
+}
+.btn_decisao button {
+    min-width: 24%;
+    padding: 16px 28px;
+    line-height: 1.2;
+}
+
 
 /* Página de resposta certa - Desinformação */
 
