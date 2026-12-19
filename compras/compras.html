@@ -2,11 +2,77 @@
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
-    <title>Compras</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Doubt - Compras</title>
     <link rel="stylesheet" href="../css/geral.css">
     <link rel="stylesheet" href="compras.css">
 </head>
+
 <body>
+
+    <div class="mesa"></div>
+
+    <img id="computador" src="../Imagens/computador.png" alt="Computador">
+
+    <img id="canetas" src="../Imagens/Canetas.png" alt="Canetas">
+
+    <img id="planta" src="../Imagens/Planta no vaso.png" alt="Planta">
+
+    <img id="rato" src="../Imagens/Rato.png" alt="Rato">
+
+    <img id="tracos_esquerda" src="../Imagens/Tracinhos.png" alt="">
+
+    <img id="tracos_direita" src="../Imagens/Tracinhos.png" alt="">
+
+    <button id="btn_fechar">Fechar o anúncio</button>
+
+    <button id="btn_comprar">Comprar</button>
+
+<!-- Aviso da resposta certa -->
+<div id="aviso_certo" class="aviso">
+
+    <div class="cabecalho_aviso">
+
+        <img class="tracos_aviso_esquerda" src="../Imagens/Tracinhos.png" alt="">
+
+        <h1 class="titulo_aviso">Parabéns!</h1>
+
+        <img class="tracos_aviso_direita" src="../Imagens/Tracinhos.png" alt="">
+
+    </div>
+
+    <p>Fizeste a escolha certa! Evitaste um possível esquema e protegeste os teus dados e o teu dinheiro.</p>
+
+    <label for="palavra_certo">Insere a palavra SEGURANÇA para continuar:</label>
+
+    <input type="text" id="palavra_certo">
+
+    <button id="btn_continuar_certo">Continuar</button>
+
+</div>
+
+<!-- Aviso da resposta errada -->
+ <div id="aviso_errado" class="aviso">
+
+    <h1 class="titulo_aviso titulo_errado">Ups! Não foi a melhor escolha.</h1>
+
+    <div class="cabecalho_aviso">
+
+        <img class="tracos_aviso_esquerda" src="../Imagens/Tracinhos.png" alt="">
+
+        <p>Ofertas demasiado boas podem esconder burlas. Verifica sempre a credibilidade do site e as opiniões de outros utilizadores.</p>
+
+        <img class="tracos_aviso_direita" src="../Imagens/Tracinhos.png" alt="">
+
+    </div>
+
+    <label for="palavra_errado">Insere a palavra SEGURANÇA para continuar:</label>
+
+    <input type="text" id="palavra_errado">
+
+    <button id="btn_continuar_errado">Continuar</button>
+
+</div>
 
 </body>
 </html>

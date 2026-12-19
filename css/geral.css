@@ -15,6 +15,7 @@ button {
     border-radius: 100px;
     font-weight: bold;
     cursor: pointer;
+    font-size: 3.2vw;
 }
 
 button:hover {
@@ -31,10 +32,77 @@ button:hover {
     border-top: 5px solid #380900;
 }
 
+/* Avisos */
+
+.aviso {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 16%;
+    width: 68%;
+    transform: translateY(-50%);
+    box-sizing: border-box;
+    background-color: #FFF3E5;
+    border: 0.6vw solid #FF4081;
+    border-radius: 50px;
+    padding: 2%;
+    text-align: center;
+    font-size: 2.5vw;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.cabecalho_aviso {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo_aviso {
+    background-color: #FFDB42;
+    border-radius: 100px;
+    width: 65%;
+    margin: 0;
+    font-size: 5vw;
+}
+
+.tracos_aviso_esquerda {
+    width: 9%;
+    transform: rotate(-90deg);
+}
+
+.tracos_aviso_direita {
+    width: 9%;
+    transform: rotate(90deg);
+}
+
+.aviso input {
+    display: block;
+    width: 70%;
+    height: 7vh;
+    margin: 2% auto;
+    border: 0.3vw solid #380900;
+    border-radius: 100px;
+    font-size: 2.5vw;
+    text-align: center;
+}
+
+.aviso button {
+    background-color: #FFAA25;
+    width: 40%;
+    height: 10vh;
+}
+
+.titulo_errado {
+    background-color: transparent;
+    color: #C60043;
+    width: 100%;
+    font-size: 4vw;
+}
 .btn_decisao{
     position: absolute;
-    left: 28px;
-    right: 0px;
+    left: 0;
+    right: 0;
     bottom: 12%;
     display: flex;
     justify-content: center;
@@ -46,8 +114,6 @@ button:hover {
     color: #111111;
     border: 3px solid #111111;
     border-radius: 999px;
-    padding: 18px 42px;
-    font-size: 30px;
+    padding: 10px 24px;
     font-weight: 700;
-    min-width: 200px;
 }
