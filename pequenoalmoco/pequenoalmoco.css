@@ -27,7 +27,34 @@
 .btn_decisao {
     left: 15%;
 }
-/* Página de resposta certa - Pequeno-almoço */
 
 
-/* Página de resposta errada - Pequeno-almoço */
+#tracinhoss{
+    position: absolute;
+    left: 50%;
+    width: 20%;
+    bottom: 60%;
+    transform: rotate(20deg);
+
+}
+
+
+.btn_decisao{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 12%;
+    display: flex;
+    justify-content: center;
+    gap: 12%;
+    z-index: 7;
+}
+.btn_decisao button {
+    padding: 10px 24px;
+}
+
+
+/* Aviso da resposta certa */
+
+
+/* Aviso da resposta errada */
