@@ -1,5 +1,4 @@
-/* Página normal - Skincare */
-#espelho{
+espelho{
     position: absolute;
     left: 35%;
     top: 0%;
@@ -68,7 +67,3 @@
     transform: rotate(75deg);
 }
 
-/* Página de resposta certa - Skincare */
-
-
-/* Página de resposta errada - Skincare */

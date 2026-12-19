@@ -19,6 +19,43 @@
         <button type="button" id="btn_viral">Usar o viral</button>
         <button type="button" id="btn-teu">Usar o teu</button>
     </div>
+
+    <!-- Aviso da resposta certa -->
+    <div id="aviso_certo" class="aviso">
+
+        <div class="cabecalho_aviso">
+
+            <img class="tracos_aviso_esquerda" src="../Imagens/Tracinhos.png" alt="">
+            <h1 class="titulo_aviso">Parabéns!</h1>
+            <img class="tracos_aviso_direita" src="../Imagens/Tracinhos.png" alt="">
+        </div>
+
+        <p>Fizeste a escolha certa! Priorizaste o cuidado da pele com critério, evitando promessas duvidosas e possíveis esquemas.</p>
+        <label for="palavra_certo">Insere a palavra PELE para conrinuar:</label>
+        <input type="text" id="palavra_certo">
+        <button id="btn_continuar_certo">Continuar</button>
+
+    </div>
+
+    <!-- Aviso da resposta errada -->
+    <div id="aviso_errado" class="aviso">
+
+        <h1 class="titulo_aviso titulo_errado">Ups! Não foi a melhor escolha.</h1>
+
+        <div class="cabecalho_aviso">
+
+            <img class="tracos_aviso_esquerda" src="../Imagens/Tracinhos.png" alt="">
+            <p>Um produto viral não é necessariamente adequado ao teu tipo de pele.</p>
+            <img class="tracos_aviso_direita" src="../Imagens/Tracinhos.png" alt="">
+
+        </div>
+
+        <label for="palavra_errado">Insere a palavra PELE para continuar:</label>
+        <input type="text" id="palavra_errado">
+        <button id="btn_continuar_errado">Continuar</button>
+
+    </div>
+
 </main>
 </body>
 </html>
