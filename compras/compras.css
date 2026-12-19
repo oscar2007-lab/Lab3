@@ -1,5 +1,71 @@
 /* Página normal - Compras */
+#computador {
+    position: absolute;
+    top: 2%;
+    left: 23%;
+    width: 54%;
+    height: 73%;
+    object-fit: contain;
+}
 
+#canetas {
+    position: absolute;
+    top: 35%;
+    left: 7%;
+    width: 14%;
+    height: 34%;
+    object-fit: contain;
+}
+
+#planta {
+    position: absolute;
+    top: 30%;
+    right: 4%;
+    width: 18%;
+    height: 39%;
+    object-fit: contain;
+}
+
+#rato {
+    position: absolute;
+    top: 60%;
+    left: 69%;
+    width: 11%;
+    height: 15%;
+    object-fit: contain;
+}
+
+#tracos_esquerda {
+    position: absolute;
+    top: 10%;
+    left: 13%;
+    width: 10%;
+    transform: rotate(-55deg);
+}
+
+#tracos_direita {
+    position: absolute;
+    top: 10%;
+    right: 13%;
+    width: 10%;
+    transform: rotate(55deg);
+}
+
+#btn_fechar {
+    position: absolute;
+    top: 78%;
+    left: 7%;
+    width: 41%;
+    height: 15%;
+}
+
+#btn_comprar {
+    position: absolute;
+    top: 78%;
+    right: 7%;
+    width: 40%;
+    height: 15%;
+}
 
 /* Página de resposta certa - Compras */
 
