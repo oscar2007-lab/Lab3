@@ -10,18 +10,25 @@
 }
 
 .btn_decisao {
-    top: 40%;
-    bottom: auto;
+    position: absolute;
+    top: auto;
+    bottom: 20%;
+    left: 0;
+    right: 0;
+    display: flex;
     justify-content: space-between;
+    align-items: flex-end;
     padding: 0 5%;
-    align-items: center;
-}
-.btn_decisao button {
-    min-width: 24%;
-    padding: 16px 28px;
-    line-height: 1.2;
+    z-index: 7;
+    box-sizing: border-box;
 }
 
+.btn_decisao button {
+    min-width: 24%;
+    line-height: 1.2;
+    font-size: 2.2vw;
+    padding: 15px 30px;
+}
 
 /* Página de resposta certa - Desinformação */
 
